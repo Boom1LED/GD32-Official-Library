@@ -1,0 +1,41 @@
+# Keil MDK build files
+*.o
+*.d
+*.axf
+*.hex
+*.bin
+*.map
+*.lst
+*.crf
+*.dep
+*.lnp
+*.htm
+*.sct
+*.tra
+*.uvguix.*
+*.uvoptx
+*.scvd
+*.dbgconf
+RTE/
+DebugConfig/
+Listings/
+Objects/
+Build/
+
+# IAR build files
+*.ewt
+*.dep
+Debug/
+Release/
+settings/
+
+# Editor/IDE
+.vscode/
+*.bak
+*.tmp
+Thumbs.db
+.DS_Store
+
+# Claude Code
+.claude/
+.spec-workflow/
